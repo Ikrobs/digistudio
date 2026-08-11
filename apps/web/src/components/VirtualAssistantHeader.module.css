@@ -1,0 +1,203 @@
+.heroBanner {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+  margin-bottom: var(--space-6);
+  position: relative;
+  overflow: hidden;
+}
+
+.topInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.heroTag {
+  color: var(--color-brass);
+  font-size: 11px;
+  font-family: var(--font-mono);
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.apiBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(212, 255, 0, 0.08);
+  border: 1px solid rgba(212, 255, 0, 0.25);
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--color-paper);
+}
+
+.apiDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-brass);
+  box-shadow: 0 0 6px var(--color-brass);
+}
+
+.assistantRow {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .assistantRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.avatarCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+}
+
+.avatarCircle {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #1e1a13;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-brass);
+}
+
+.avatarPulse {
+  animation: pulseGlow 1.5s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 255, 0, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(212, 255, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 255, 0, 0);
+  }
+}
+
+.reactionEmoji {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  font-size: 14px;
+  background: #000;
+  border-radius: 50%;
+  padding: 1px;
+}
+
+.avatarName {
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+
+.avatarStatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.statusDotSmall {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Balão de mensagem resposta da atendente */
+.speechBalloonContainer {
+  position: relative;
+}
+
+.speechBalloonsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.speechBalloonPointer {
+  position: absolute;
+  left: -8px;
+  top: 24px;
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-right: 8px solid #1c1c1c;
+}
+
+@media (max-width: 768px) {
+  .speechBalloonPointer {
+    display: none;
+  }
+}
+
+.speechBalloon {
+  background: #1c1c1c;
+  border: 1px solid rgba(212, 255, 0, 0.3);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.balloonTyping {
+  border-color: var(--color-brass);
+  background: #222;
+}
+
+.balloonHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.balloonSpeaker {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-brass);
+  letter-spacing: 0.08em;
+}
+
+.balloonTime {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--color-paper-dim);
+}
+
+.balloonText {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: #ffffff;
+  line-height: 1.5;
+  font-weight: 500;
+}

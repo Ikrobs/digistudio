@@ -1,0 +1,120 @@
+/* ============================================================
+   DESIGN TOKENS — Bento Grid Theme (Digital Studio)
+   ============================================================ */
+
+:root,
+[data-theme="ink"] {
+  /* --- Cor: paleta "Bento Grid Dark" --- */
+  --color-ink: #080808;          /* fundo principal */
+  --color-surface: #111111;      /* cards, painéis bento */
+  --color-surface-2: #1a1a1a;    /* hover e cards secundários */
+  --color-paper: #f0f0f0;        /* texto principal */
+  --color-paper-dim: #888888;    /* texto secundário */
+  --color-violet: #D4FF00;       /* destaque e acento principal lime */
+  --color-violet-dim: rgba(212, 255, 0, 0.2);
+  --color-brass: #D4FF00;        /* ação primária (verde lima) */
+  --color-brass-hover: #e2ff33;
+  --color-blood: #ff4d4d;        /* alertas */
+  --color-border: #222222;       /* bordas bento contrastantes */
+
+  /* --- Tipografia --- */
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 14.5px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: clamp(28px, 4vw, 38px);
+
+  /* --- Espaçamento --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* --- Raio e bordas estilo Bento Grid --- */
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+}
+
+/* Tema 2: Gold Luxury (Estúdio Dourado & Preto) */
+[data-theme="gold"] {
+  --color-ink: #0a0907;
+  --color-surface: #14120e;
+  --color-surface-2: #211d17;
+  --color-paper: #f7f3e8;
+  --color-paper-dim: #998e78;
+  --color-violet: #eab308;
+  --color-violet-dim: rgba(234, 179, 8, 0.2);
+  --color-brass: #eab308;
+  --color-brass-hover: #facc15;
+  --color-blood: #ef4444;
+  --color-border: #2e281e;
+}
+
+/* Tema 3: Cyberpunk Neon (Ciano & Roxo Neon) */
+[data-theme="cyber"] {
+  --color-ink: #080812;
+  --color-surface: #101024;
+  --color-surface-2: #1b1b38;
+  --color-paper: #f0f4ff;
+  --color-paper-dim: #8282b8;
+  --color-violet: #00f0ff;
+  --color-violet-dim: rgba(0, 240, 255, 0.2);
+  --color-brass: #00f0ff;
+  --color-brass-hover: #52f6ff;
+  --color-blood: #ff2a6d;
+  --color-border: #22224d;
+}
+
+/* Tema 4: Emerald Mint (Verde Esmeralda Obsidian) */
+[data-theme="emerald"] {
+  --color-ink: #05120e;
+  --color-surface: #0a1f18;
+  --color-surface-2: #123026;
+  --color-paper: #ecfdf5;
+  --color-paper-dim: #6ee7b7;
+  --color-violet: #10b981;
+  --color-violet-dim: rgba(16, 185, 129, 0.2);
+  --color-brass: #10b981;
+  --color-brass-hover: #34d399;
+  --color-blood: #f43f5e;
+  --color-border: #144234;
+}
+
+/* Tema 5: Slate Minimal (Monokai Laranja & Grafite) */
+[data-theme="monokai"] {
+  --color-ink: #121215;
+  --color-surface: #1c1c21;
+  --color-surface-2: #282830;
+  --color-paper: #f4f4f6;
+  --color-paper-dim: #92929e;
+  --color-violet: #f97316;
+  --color-violet-dim: rgba(249, 115, 22, 0.2);
+  --color-brass: #f97316;
+  --color-brass-hover: #fb923c;
+  --color-blood: #ef4444;
+  --color-border: #33333d;
+}
+
+/* Tema 6: Paper Light (Warm Studio Clear) */
+[data-theme="light"] {
+  --color-ink: #f5f3ef;
+  --color-surface: #ffffff;
+  --color-surface-2: #e8e4dc;
+  --color-paper: #1c1917;
+  --color-paper-dim: #78716c;
+  --color-violet: #d97706;
+  --color-violet-dim: rgba(217, 119, 6, 0.15);
+  --color-brass: #d97706;
+  --color-brass-hover: #f59e0b;
+  --color-blood: #dc2626;
+  --color-border: #d6d1c7;
+}
+

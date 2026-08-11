@@ -1,0 +1,91 @@
+// Estúdio Digital — Schema v2 (Dark Obsidian Edition)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ChannelType {
+  whatsapp
+  web
+  instagram
+}
+
+enum SessionPhase {
+  onboarding
+  active
+  closing
+  completed
+}
+
+model Session {
+  id          String        @id @default(cuid())
+  channel     ChannelType   @default(web)
+  phoneNumber String?       @map("phone_number")
+  phase       SessionPhase  @default(onboarding)
+  createdAt   DateTime      @default(now()) @map("created_at")
+  updatedAt   DateTime      @updatedAt @map("updated_at")
+
+  messages    Message[]
+  lead        Lead?
+
+  @@map("sessions")
+}
+
+model Message {
+  id          String   @id @default(cuid())
+  sessionId   String   @map("session_id")
+  session     Session  @relation(fields: [sessionId], references: [id])
+  role        String   // "user" | "assistant"
+  type        String   @default("text") // "text" | "image" | "audio"
+  content     String
+  imageUrl    String?  @map("image_url")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("messages")
+}
+
+model Lead {
+  id               String   @id @default(cuid())
+  sessionId        String   @unique @map("session_id")
+  session          Session  @relation(fields: [sessionId], references: [id])
+
+  tipo             String   @default("indeciso")
+  ideia            String?
+  estilo           String?
+  localCorpo       String?  @map("local_corpo")
+  tamanho          String?
+  faixaOrcamento   String?  @map("faixa_orcamento")
+  referenciaUrl    String?  @map("referencia_url")
+  decalqueUrl      String?  @map("decalque_url")
+  possuiTatuagem   Boolean? @map("possui_tatuagem")
+  coverUp          Boolean? @map("cover_up")
+
+  score            Int      @default(0)
+  status           String   @default("aguardando") // aguardando | aprovado | recusado
+
+  // Anamnese / LGPD
+  anamneseJson     Json?    @map("anamnese_json")
+  assinaturaUrl    String?  @map("assinatura_url")
+  assinadoEm       DateTime? @map("assinado_em")
+
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  @@map("leads")
+}
+
+model PortfolioPiece {
+  id          String   @id @default(cuid())
+  titulo      String
+  estilo      String
+  localCorpo  String   @map("local_corpo")
+  imagemUrl   String   @map("imagem_url")
+  criadoEm    DateTime @default(now()) @map("criado_em")
+
+  @@map("portfolio_pieces")
+}

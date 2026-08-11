@@ -1,0 +1,119 @@
+.box {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: slideInUp 0.5s var(--ease-spring) both;
+}
+
+.welcome {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.avatar {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--glass-bg-light);
+  border: var(--glass-border-glow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cyan);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-neon-cyan);
+}
+
+.avatarDot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--emerald);
+  border-radius: 50%;
+  bottom: 1px;
+  right: 1px;
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 0 6px rgba(0, 230, 118, 0.5);
+}
+
+.welcomeText {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cyan);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.message {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  white-space: pre-line;
+}
+
+.inputArea {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.textarea {
+  width: 100%;
+  background: var(--glass-bg-light);
+  border: var(--glass-border);
+  border-radius: var(--r-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  padding: 14px 18px;
+  resize: none;
+  outline: none;
+  min-height: 56px;
+  max-height: 140px;
+  transition: border var(--dur-mid), box-shadow var(--dur-mid);
+  line-height: 1.5;
+}
+
+.textarea::placeholder { color: var(--text-muted); }
+
+.textarea:focus {
+  border: var(--glass-border-glow);
+  box-shadow: var(--shadow-neon-cyan);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sendBtn {
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.sendBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.hiddenFile {
+  display: none;
+}

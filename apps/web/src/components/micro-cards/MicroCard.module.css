@@ -1,0 +1,250 @@
+.card {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.titleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.titleGroup h4 {
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.cardBadge {
+  font-size: 11px;
+  font-family: var(--font-display);
+  color: var(--cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cardSub {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.hiddenFile { display: none; }
+
+.uploadSkinRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.canvasContainer {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  background: var(--bg-surface);
+  border: var(--glass-border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skinBg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholderSkin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.stencilWrapper {
+  position: absolute;
+  top: 30%;
+  left: 35%;
+  user-select: none;
+  touch-action: none;
+}
+
+.stencilImg {
+  max-width: 140px;
+  filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.6));
+}
+
+.controlsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 12px;
+  background: var(--glass-bg-light);
+  border: var(--glass-border);
+  border-radius: var(--r-md);
+}
+
+.controlItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.existingTattooNotice {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--cyan-dim);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  border-radius: var(--r-md);
+  font-size: 12px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--text-primary);
+  margin-top: 4px;
+}
+
+/* Grid & Cards específicos */
+.vibeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.vibeOption {
+  padding: 14px;
+  border-radius: var(--r-md);
+  background: var(--glass-bg-light);
+  border: var(--glass-border);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all var(--dur-mid);
+}
+
+.vibeOption:hover, .vibeOption.selected {
+  border-color: rgba(0, 229, 255, 0.35);
+  background: var(--cyan-dim);
+}
+
+.vibeTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.vibeDesc {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.portfolioCard {
+  position: relative;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--bg-surface);
+  border: var(--glass-border);
+}
+
+.portfolioImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolioActions {
+  position: absolute;
+  bottom: 0;
+  inset-x: 0;
+  padding: 8px;
+  background: linear-gradient(transparent, rgba(8, 11, 16, 0.9));
+  display: flex;
+  justify-content: space-around;
+}
+
+.anatomyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.anatomyChip {
+  padding: 12px;
+  text-align: center;
+  border-radius: var(--r-md);
+  background: var(--glass-bg-light);
+  border: var(--glass-border);
+  cursor: pointer;
+  font-size: 13px;
+  transition: all var(--dur-mid);
+}
+
+.anatomyChip:hover, .anatomyChip.selected {
+  background: var(--cyan-dim);
+  border-color: rgba(0, 229, 255, 0.35);
+  color: var(--cyan);
+}
+
+.rulerScale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.rulerValue {
+  text-align: center;
+  font-size: 28px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--cyan);
+}
+
+.quoteGauge {
+  text-align: center;
+  padding: 20px;
+  background: var(--glass-bg-light);
+  border: var(--glass-border-glow);
+  border-radius: var(--r-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quoteAmount {
+  font-size: 32px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--cyan);
+}

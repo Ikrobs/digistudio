@@ -1,0 +1,56 @@
+.footerContainer {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.footerBox {
+  width: 100%;
+  max-width: 680px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: var(--r-xl);
+  pointer-events: auto;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  outline: none;
+}
+
+.input::placeholder { color: var(--text-muted); }
+
+.sendBtn {
+  padding: 10px 16px;
+  border-radius: var(--r-md);
+}
+
+.sendBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.recording {
+  color: var(--rose) !important;
+  border-color: var(--rose) !important;
+  animation: pulse-ring 1s ease-in-out infinite;
+}
+
+.hiddenFile {
+  display: none;
+}
